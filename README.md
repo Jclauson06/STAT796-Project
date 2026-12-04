@@ -15,7 +15,6 @@ Hotel booking cancellations create uncertainty for revenue, room availability, a
 
 [View the Full Statistical Report](https://jclauson06.github.io/STAT796-Project/analysis.html)
 
-If GitHub displays the HTML source instead of the rendered report, download the HTML file and open it in a web browser.
 
 ## Reproduce the Analysis
 
